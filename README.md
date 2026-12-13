@@ -31,6 +31,8 @@ Ensuite, l'appli se met à jour toute seule. Quand une nouvelle version sort, el
 | 📶 **Même Wi-Fi** | Tout le monde dans la même pièce | Le même Wi-Fi, ou le partage de connexion de l'hôte |
 | 🌍 **En ligne** | Des amis à distance | Une connexion Internet |
 
+🤖 **Contre l'ordinateur** : n'importe quelle bannière peut être tenue par une IA, en Facile, Normal ou Difficile. On peut jouer seul contre 1 à 3 IA, ou compléter une table entre amis.
+
 En réseau, **seul l'hôte installe l'appli**. Les autres rejoignent avec leur téléphone, Android ou iPhone, en **scannant un QR code** ou en ouvrant un lien. Tout se passe dans le navigateur, sans rien installer. En ligne, la table porte un code de 5 lettres.
 
 Le téléphone de l'hôte fait tourner la partie : il garde l'écran allumé, et la partie attend s'il quitte l'appli.
